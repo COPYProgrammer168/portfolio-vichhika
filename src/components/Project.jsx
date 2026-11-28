@@ -1,6 +1,8 @@
 import { useScrollFade } from "../hooks/useScrollFade";
 import frontendImg from "../assets/frontend.jpg";
 import figmaImg from "../assets/figma.jpg";
+import tonleverdeImg from "../assets/tonleverde.png";
+import clipforgeImg from "../assets/clipforge.png";
 
 const projects = [
   {
@@ -30,14 +32,66 @@ const projects = [
     img: frontendImg
   },
   {
-    title: "Template Project - Tronmatix Computer Figma Design",
+    title: "ClipForge — AI Video Clipping Tool",
     date: "2026",
-    description: "A secondary project showcasing technical versatility, featuring a design and integrated Frontend.",
+    description: "An AI-powered video clipping and repurposing platform that transforms long-form footage into viral, ready-to-post short clips. Automatically detects peak engagement moments, generates word-level timed captions, and renders multi-aspect ratio formats for TikTok, Shorts, and Reels.",
     features: [
-      "Template Project",
+      "AI Highlight & Hook Detection",
+      "Word-Level Timed Animated Captions",
+      "Multi-Ratio Output (9:16, 1:1, 16:9)",
+      "Smart Face & Action Auto-Reframing",
+      "Interactive Video Player & Trimmer",
+      "High-Performance Cloud Pipeline",
+    ],
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "AI Video Processing",
+      "Render",
+    ],
+    liveUrl: "https://clipforge-2tng.onrender.com",
+    img: clipforgeImg
+  },
+  {
+    title: "Tonle Verde Group",
+    date: "2026",
+    description: "A premier corporate and real estate platform built for a Cambodian construction and development group. Features comprehensive property showcases, commercial projects, bilingual localization (Khmer / English), smooth preloader transitions, and online job applications with CV upload.",
+    features: [
+      "Bilingual Support (Khmer & English)",
+      "Interactive Gated Communities & Commercial Showcase",
+      "Dynamic Preloader & Smooth Page Transitions",
+      "Job Portal & CV Application Flow",
+      "Mobile-First Responsive Design",
+      "Fast & Secure Cloud Deployment",
+    ],
+    stack: [
+      "Laravel",
+      "Blade",
+      "Tailwind CSS",
+      "Alpine.js",
+      "PHP",
+      "Render",
+    ],
+    liveUrl: "https://tonleverdegroup.onrender.com/",
+    img: tonleverdeImg
+  },
+  {
+    title: "Tronmatix Computer — UI/UX Design",
+    date: "2026",
+    description: "A comprehensive UI/UX design system and interactive prototype for the Tronmatix Computer hardware e-commerce platform, engineered in Figma prior to frontend development.",
+    features: [
+      "Custom Design System & Component Library",
+      "Desktop & Mobile Responsive Grid",
+      "High-Fidelity Interactive Prototype",
+      "Complete User Flows: Catalog, Cart, & Checkout",
     ],
     stack: [
       "Figma",
+      "UI/UX Design",
+      "Design Systems",
+      "Prototyping",
     ],
     liveUrl: "https://www.figma.com/design/0128XEe7UKajp4G4ZrVy0m/TronmatixComuter?node-id=0-1&t=xITkohOXoQRkgMwP-1",
     img: figmaImg

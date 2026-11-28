@@ -2,6 +2,9 @@ import { useState } from 'react'
 import { useScrollFade } from '../hooks/useScrollFade'
 import styles from './Projects.module.css'
 
+import tonleverdeImg from '../assets/tonleverde.png'
+import clipforgeImg from '../assets/clipforge.png'
+
 /* ── EDIT YOUR PROJECTS HERE ─────────────────── */
 const PROJECTS = [
   {
@@ -9,32 +12,32 @@ const PROJECTS = [
     role: 'Full Stack Developer · Thesis Project',
     desc: `Built a full e-commerce platform for computer hardware from scratch as my final-year university thesis — solo, end to end. Covers everything from database design and REST API to Google OAuth, Maps integration, Khmer/English localization, and production deployment on Render.`,
     image: 'https://images.unsplash.com/photo-1661956602116-aa6865609028?w=900&q=80',
-    liveUrl: 'https://tronmatix.onrender.com',
+    liveUrl: 'https://tronmatix-frontend.onrender.com/',
     githubUrl: 'https://github.com/yourusername/tronmatix',
     tags: ['Laravel', 'React', 'MySQL', 'Google OAuth', 'Maps API', 'Render'],
     accentTags: ['Laravel', 'React'],
     featured: true,
   },
   {
-    title: 'Project Two',
-    role: 'Role · Type',
-    desc: 'Describe what this project does. Focus on what problem it solves and what you shipped specifically. Two or three sentences is enough.',
-    image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&q=80',
-    liveUrl: '',
+    title: 'ClipForge',
+    role: 'Full Stack / AI Developer',
+    desc: 'AI-powered video clipping and repurposing platform that converts long-form footage into viral short-form clips with highlight detection, timed captions, and multi-aspect ratio rendering.',
+    image: clipforgeImg,
+    liveUrl: 'https://clipforge-2tng.onrender.com',
     githubUrl: '',
-    tags: ['Tech A', 'Tech B', 'Tech C'],
-    accentTags: [],
+    tags: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'AI Video', 'Render'],
+    accentTags: ['Next.js', 'AI Video'],
     featured: false,
   },
   {
-    title: 'Project Three',
-    role: 'Role · Type',
-    desc: 'Another project. Could be a course assignment, open source contribution, or personal experiment. Real scope beats big names.',
-    image: 'https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=900&q=80',
-    liveUrl: '',
+    title: 'Tonle Verde Group',
+    role: 'Frontend / Full Stack Developer',
+    desc: 'Modern corporate and real estate platform built for a premier construction and development group. Features property showcases, bilingual localization (Khmer / English), smooth preloader transitions, and online job applications.',
+    image: tonleverdeImg,
+    liveUrl: 'https://tonleverdegroup.onrender.com/',
     githubUrl: '',
-    tags: ['Tech A', 'Tech B'],
-    accentTags: [],
+    tags: ['Laravel', 'Blade', 'Tailwind CSS', 'Alpine.js', 'PHP', 'Render'],
+    accentTags: ['Laravel', 'Tailwind CSS'],
     featured: false,
   },
 ]
