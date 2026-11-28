@@ -108,7 +108,7 @@ export default function Contact() {
 
               {/* Telegram card */}
               <a
-                href="https://t.me/vichhika_949"
+                href="https://t.me/vichhika_kry"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="sci-card p-4 flex items-center gap-4 group"
@@ -140,7 +140,7 @@ export default function Contact() {
                     TELEGRAM
                   </div>
                   <span className="text-sm" style={{ color: 'var(--text)', fontFamily: 'Exo 2, sans-serif' }}>
-                    @vichhika_949
+                    @vichhika_kry
                   </span>
                 </div>
               </a>

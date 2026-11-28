@@ -178,7 +178,7 @@ export default function Hero() {
             </a>
             <span style={{ opacity: 0.3, color: "var(--text)" }}>|</span>
             <a
-              href="https://t.me/@vichhika_949"
+              href="https://t.me/vichhika_kry"
               target="_blank"
               rel="noopener noreferrer"
               className="text-xs tracking-widest transition-all hover:opacity-100 opacity-60 font-bold"
@@ -188,7 +188,7 @@ export default function Hero() {
                 textDecoration: "none",
               }}
             >
-              @vichhika_949
+              @vichhika_kry
             </a>
           </div>
         </div>
